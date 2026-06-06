@@ -249,7 +249,7 @@ def run_query(url, name, notify, minPrice, maxPrice):
     json_data = json.loads(script_tag.string)
 
     try:
-        items_list = json_data['props']['pageProps']['initialState']['items']['list']
+        items_list = json_data['props']['pageProps']['initialState']['items']['originalList']
     except KeyError:
         items_list = []
 
